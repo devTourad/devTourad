@@ -1,5 +1,14 @@
 # TOURAD DAH
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-00D9FF?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Security-Engineering-111827?style=for-the-badge&logo=shield&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/Always-Inspiring%20Pentesting-00FF9C?style=for-the-badge&logo= kali&logoColor=black"/>
+</p>
 
+<p align="center">
+  <i>2+ Years of Hands-on Experience in Software Engineering & Security</i><br/>
+  <b>Always Learning. Always Exploring. Always Pentesting.</b>
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=CYBERSECURITY+%26+INFRASTRUCTURE;NETWORK+ENGINEERING+%7C+SYSTEMS+SECURITY;OFFENSIVE+SECURITY+%7C+PENTESTING;SECURE+SYSTEMS.+RESILIENT+NETWORKS." alt="Typing SVG"/>
 </p>
