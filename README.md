@@ -19,7 +19,7 @@
 
 ---
 
-## `01 // PROFILE`
+## `  PROFILE`
 
 Cybersecurity-oriented engineer and software developer focused on **network security, system hardening, infrastructure, penetration testing, and secure architecture**.
 
@@ -34,7 +34,7 @@ I combine hands-on software engineering experience with security assessment, net
 
 ---
 
-## `02 // SECURITY & INFRASTRUCTURE`
+## `  SECURITY & INFRASTRUCTURE`
 
 <table>
 <tr>
@@ -97,44 +97,8 @@ I combine hands-on software engineering experience with security assessment, net
 
 ---
 
-## `03 // TECHNICAL TOOLKIT`
 
-### Network & Security
-
-<p>
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-1679A7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge"/>
-</p>
-
-### Systems & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-0078D4?style=for-the-badge"/>
-</p>
-
-### Software Engineering & Automation
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
----
-
-## `04 // NETWORK ENGINEERING LABS`
+## ` NETWORK ENGINEERING LABS`
 
 ### Enterprise Network Infrastructure — Cisco
 
@@ -155,7 +119,7 @@ Designed and implemented an enterprise-oriented network topology using Cisco Pac
 
 ---
 
-## `05 // SELECTED PROJECTS`
+## `  SELECTED PROJECTS`
 
 ### CyberReuse — Security Assessment Platform
 
@@ -197,11 +161,11 @@ Mobile application showcasing Mauritania's heritage, tourism routes, and destina
 
 AI-powered marketing assistant designed to help African small businesses create marketing content through conversational interaction.
 
-🏆 **1st Place — AI & Machine Learning Track, NKTT AI Build 2026**
+ **1st Place — AI & Machine Learning Track, NKTT AI Build 2026**
 
 ---
 
-## `06 // PROFESSIONAL EXPERIENCE`
+## ` PROFESSIONAL EXPERIENCE`
 
 ### SIHASOFT
 **Founder & Lead Engineer | 2026 — Present**
@@ -230,7 +194,7 @@ Developed a Flutter patient application and supporting backend and clinician das
 
 ---
 
-## `07 // EDUCATION`
+## ` EDUCATION`
 
 ### Master — Ingénierie Informatique, Sécurité et Systèmes (2I2S)
 **FSR — Mohammed V University | 2026 — Present**
@@ -254,36 +218,6 @@ Graduated, ranked second in the graduating class.
 - 🤖 Co-founder — SAWAQLI AI.
 
 ---
-
-## `09 // GITHUB ANALYTICS`
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=devtourad&show_icons=true&hide_border=true&theme=transparent&title_color=00D9FF&icon_color=00D9FF"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=devtourad&hide_border=true&theme=transparent"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devtourad&theme=github-compact&hide_border=true&area=true"/>
-</p>
-
----
-
-## `10 // CONTACT`
-
-<p align="center">
-<a href="https://tourad-dah.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-<a href="https://linkedin.com/in/tourad-dah-39b350390">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/devtourad">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:touraddah387@gmail.com">
-<img src="https://img.shields.io/badge/Email-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
-</p>
 
 <p align="center">
 <i>Secure the systems. Understand the networks. Build resilient infrastructure.</i>
