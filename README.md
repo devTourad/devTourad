@@ -1,203 +1,147 @@
-<img align="right" src="https://raw.githubusercontent.com/mohamedelkashef15/mohamedelkashef15/main/github-profile.png" width="30%">
+# 👨‍💻 Tourad Dah
 
-<h1>
-  Hi there, I'm Tourad Dah
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h1>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Network+Engineering;Systems+%26+Infrastructure+Security;Penetration+Testing+%7C+Linux;Securing+Systems.+Understanding+Networks](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=22\&duration=3000\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=650\&lines=Cybersecurity+%7C+Network+Engineering;Systems+%26+Infrastructure+Security;Penetration+Testing+%7C+Linux;Securing+Systems.+Understanding+Networks)."/> \</p>
 
-<p>
-  <strong>Software Developer</strong> ·
-  <strong>Security Researcher</strong> ·
-  <strong>Penetration Tester</strong> ·
-  <strong>Tech Entrepreneur</strong>
-</p>
-
-<p>
-  I build secure and scalable web applications, with a strong focus on
-  <strong>backend development, application security and cybersecurity research</strong>.
-  I'm the <strong>CEO & Founder of SIHASOFT</strong>, where I work on digital
-  solutions for healthcare and organizations.
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge\&logo=hackthebox\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Networking-Infrastructure-00bfff?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Networking-Infrastructure-00bfff?style=for-the-badge\&logo=cisco\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Systems-Linux-111111?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Systems-Linux-111111?style=for-the-badge\&logo=linux\&logoColor=white)"/> \</p>
 
 ---
 
-## 👨‍💻 About Me
+## `$ whoami`
 
-* 🎓 **Licence in Management Information Systems — ISCAE Mauritania (2026)**
-* 🏆 **2nd in my graduating class — 15.87/20**
-* 🚀 **CEO & Founder of SIHASOFT**
-* 🔐 **Security Researcher & Penetration Tester at Hullulsoft**
-* 👥 **Founder of ISCAE Developer Community (IDC)**
-* 🤖 **Co-founder of SEWAQLI AI**
-* 🇲🇷 Member of the **Mauritanian Engineering Community (MEC)**
-* 🧠 Interested in **Web Security, Application Security, Backend Engineering & AI**
+Cybersecurity-oriented engineer interested in securing, understanding, and operating modern IT infrastructures.
 
----
+My interests span **network engineering, system administration, infrastructure security, penetration testing, and secure architecture**, combining technical exploration with software engineering and automation.
 
-## 🚀 What I Do
-
-### Software Development
-
-I design and develop modern applications from architecture to deployment, with a particular focus on backend systems and REST APIs.
-
-### Cybersecurity
-
-I explore web application security, vulnerability research and penetration testing, with a focus on identifying and understanding real-world security issues.
-
-### Entrepreneurship
-
-Through **SIHASOFT**, I work on building digital products that solve practical problems, particularly in healthcare and organizational digitalization.
+- 🎓 Master's Student — **2I2S, FSR Mohammed V University**
+- 🔐 Cybersecurity & Penetration Testing
+- 🌐 Network Engineering & Network Security
+- 🖥️ Linux Systems & Infrastructure
+- 🏗️ Secure Systems Architecture
+- 🚀 Founder & CEO — SIHASOFT
+- 🥇 AI/ML Track Winner — NKTT BUILD AI Hackathon
 
 ---
 
-## 🏗️ Featured Project
+## 🛡️ Core Domains
 
-### SIHASOFT — Secure Medical SaaS Platform
-
-A secure SaaS platform designed for **dental clinics and patient journey digitalization**.
-
-The platform is based on:
-
-* 🏢 Multi-tenant architecture
-* 🔐 Secure authentication and role-based access control
-* 🧬 Biometric authentication
-* 📱 Mobile patient experience
-* 📄 Cryptographic document verification
-* 🔎 QR Code document verification
-* 🩺 Patient and clinic management
-* 📊 Administrative dashboards
-* 🔄 REST APIs
-
-**Stack:** Django · Django REST Framework · PostgreSQL · Next.js · React · Flutter · JWT · RBAC
+| Domain               | Areas of Interest                                                 |
+| -------------------- | ----------------------------------------------------------------- |
+| Cybersecurity        | Penetration Testing, Vulnerability Assessment, Security Hardening |
+| Network Engineering  | TCP/IP, VLANs, Routing, Switching, ACLs, NAT, VPN                 |
+| Network Security     | Firewalls, Network Segmentation, Traffic Analysis                 |
+| Systems              | Linux, Windows, System Administration, SSH, Permissions           |
+| Infrastructure       | Virtualization, Servers, Network Services, Secure Architecture    |
+| Offensive Security   | Reconnaissance, Enumeration, Web & Network Testing                |
+| Application Security | OWASP, API Security, Authentication, Authorization                |
+| Automation           | Python, Bash, Security Tooling, Infrastructure Scripts            |
 
 ---
 
-## 🧪 Cybersecurity Focus
+## ⚔️ Security Arsenal
 
-I'm particularly interested in:
-
-* Web Application Security
-* Penetration Testing
-* Vulnerability Research
-* OWASP Top 10
-* API Security
-* Authentication & Authorization
-* SQL Injection
-* XSS
-* CSRF
-* Linux
-* Capture The Flag (CTF)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-004B87?style=for-the-badge](https://img.shields.io/badge/Nmap-004B87?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)"/>
+\</p>
 
 ---
 
-## 🛠️ Technologies
+## 🌐 Networking & Infrastructure
 
-### Backend
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Packet_Tracer-0078D4?style=for-the-badge](https://img.shields.io/badge/Packet_Tracer-0078D4?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Linux_Server-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux_Server-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge\&logo=virtualbox\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+\</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
+**Networking concepts & labs**
 
-### Frontend
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-
-### Mobile
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
-
-### DevOps & Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
+- VLANs & Inter-VLAN Routing
+- Static Routing & Dynamic Routing
+- OSPF, RIP & EIGRP
+- ACLs, NAT & DHCP
+- EtherChannel & HSRP
+- VPN & Network Segmentation
+- Packet Capture & Protocol Analysis
 
 ---
 
-## 🏆 Achievements
+## 🖥️ Systems & Engineering
 
-* 🥇 **1st Place — AI & Machine Learning Track**
-
-  * NKTT BUILD AI Hackathon
-  * Project: **SEWAQLI AI**
-
-* 🥈 **2nd in graduating class**
-
-  * Licence in Management Information Systems
-  * Final average: **15.87/20**
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-121011?style=for-the-badge\&logo=gnubash\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+\</p>
 
 ---
 
-## 👥 Leadership & Community
+## 🚀 Selected Projects
 
-### ISCAE Developer Community — IDC
+### 🔎 CyberReuse
 
-**Founder**
+Security assessment platform integrating reusable software components and vulnerability management workflows.
 
-A student technology community focused on software development, technical learning, workshops and knowledge sharing.
+**Stack:** Flask · React · TypeScript · OWASP ZAP · DefectDojo
 
-### SEWAQLI AI
+### 🏥 SIHASOFT
 
-**Co-founder**
+Secure digital healthcare platform with multi-tenant architecture, authentication, access control, and healthcare workflow management.
 
-An AI-powered marketing assistant designed to help African small businesses create and manage marketing content through conversational interaction.
+**Stack:** Django · PostgreSQL · Next.js · REST APIs
 
-### Mauritanian Engineering Community — MEC
+### 🤖 SEWAQLI AI
 
-**Member**
+AI-powered marketing assistant helping African small businesses create and manage digital content.
 
-Participating in the Mauritanian engineering and technology community.
+🏆 First Place — AI & Machine Learning Track, NKTT BUILD AI Hackathon
+
+---
+
+## 📚 Currently Exploring
+
+```bash
+> Network Security & Infrastructure
+> Linux Administration & System Hardening
+> Offensive Security & Penetration Testing
+> Vulnerability Research
+> Secure Network Architecture
+> Virtualization & Homelab Environments
+> Infrastructure Security Automation
+```
 
 ---
 
 ## 📊 GitHub Activity
 
-<div align="center">
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=devtourad&show_icons=true&theme=chartreuse-dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=devtourad\&show_icons=true\&theme=chartreuse-dark\&hide_border=true)"/>   \<img height="170" src="[https://github-readme-streak-stats.herokuapp.com/?user=devtourad&theme=dark&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=devtourad\&theme=dark\&hide_border=true)"/> \</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=devtourad&show_icons=true&theme=transparent&hide_border=true&title_color=1E90FF&icon_color=1E90FF&text_color=417E87" alt="GitHub Stats"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=devtourad&theme=transparent&hide_border=true&ring=1E90FF&fire=1E90FF&currStreakLabel=417E87" alt="GitHub Streak"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devtourad&bg_color=none&color=1E90FF&line=1E90FF&point=417E87&area=true&hide_border=true&radius=15&title_color=1E90FF" alt="GitHub Activity Graph"/>
-
-</div>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=devtourad&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=devtourad\&theme=github-compact\&hide_border=true)"/> \</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🌍 Connect
 
-<p align="center">
+\<p align="center">
+&#x20; \<a href="[https://github.com/devtourad](https://github.com/devtourad)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/tourad-dah-39b350390](https://www.linkedin.com/in/tourad-dah-39b350390)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://tourad-dah.vercel.app/](https://tourad-dah.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge\&logo=vercel\&logoColor=black)"/>
+&#x20; \</a>
+\</p>
 
-<a href="https://www.linkedin.com/in/dahtourad">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://tourad-dah.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-17324D?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-
-<a href="https://github.com/devtourad">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="mailto:touraddah387@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>Building software. Researching security. Creating useful technology.</i>
-</p>
+\<p align="center">
+&#x20; \<i>Understand the infrastructure. Identify the weaknesses. Secure the system.\</i>
+\</p>
