@@ -107,28 +107,6 @@ I combine hands-on software engineering experience with security assessment, net
 ---
 
 
-## ` NETWORK ENGINEERING LABS`
-
-### Enterprise Network Infrastructure — Cisco
-
-Designed and implemented an enterprise-oriented network topology using Cisco Packet Tracer.
-
-**Architecture components:**
-
-- Dynamic routing with OSPF, EIGRP, and RIP.
-- Route redistribution between routing domains.
-- VLAN segmentation and inter-VLAN routing.
-- HSRP gateway redundancy.
-- GRE site-to-site tunnels.
-- Cisco ASA perimeter firewall.
-- ACL policies, NAT, and DHCP.
-- EtherChannel link aggregation.
-
-**Focus:** network segmentation, availability, routing interoperability, and infrastructure security.
-
----
-
-
 
 ## ` EDUCATION`
 
