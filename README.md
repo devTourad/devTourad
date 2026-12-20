@@ -128,80 +128,7 @@ Designed and implemented an enterprise-oriented network topology using Cisco Pac
 
 ---
 
-## `  SELECTED PROJECTS`
 
-### CyberReuse — Security Assessment Platform
-
-Security-oriented web platform integrating reusable components and vulnerability management workflows.
-
-**Technologies:** Flask · React · TypeScript · OWASP ZAP · DefectDojo
-
-### SIHASOFT — Secure Healthcare SaaS
-
-Healthcare digitalization platform designed around secure multi-tenant architecture, authentication, authorization, and medical document verification.
-
-**Technologies:** Django · DRF · PostgreSQL · Next.js · Flutter · JWT · RBAC
-
-### MHUAT — Government Mission Management
-
-Production web application supporting administrative mission workflows, access control, auditability, and PostgreSQL-backed operations.
-
-**Technologies:** Django · DRF · PostgreSQL · Next.js
-
-### SYSKAT — Diabetic Patient Follow-up
-
-Mobile and web solution for patient follow-up, secure synchronization, and clinician monitoring.
-
-**Technologies:** Flutter · Django REST Framework · React · PostgreSQL
-
-### Hospital Indigence Management
-
-Digital platform designed to register, verify, and manage indigent patient records for Selibaby Regional Hospital.
-
-**Technologies:** Django · JavaScript
-
-### Tourism Mauritania
-
-Mobile application showcasing Mauritania's heritage, tourism routes, and destinations.
-
-**Technologies:** Flutter · Supabase · REST APIs
-
-### SAWAQLI AI
-
-AI-powered marketing assistant designed to help African small businesses create marketing content through conversational interaction.
-
- **1st Place — AI & Machine Learning Track, NKTT AI Build 2026**
-
----
-
-## ` PROFESSIONAL EXPERIENCE`
-
-### SIHASOFT
-**Founder & Lead Engineer | 2026 — Present**
-
-Building digital healthcare solutions and secure multi-tenant SaaS infrastructure.
-
-### Hululsoft
-**Software Developer & Security Researcher | 2025 — Present**
-
-Web and mobile security assessment, penetration testing, authentication reviews, cryptographic analysis, and remediation guidance.
-
-### Ministry of Housing & Urban Planning — Mauritania
-**Full Stack Developer | 2025 — Present**
-
-Development, maintenance, database administration, and security hardening of administrative workflow software.
-
-### DGTCP — General Directorate of Treasury
-**Full Stack Developer Intern | 2025**
-
-Designed and implemented internal administrative software with secure authentication and role-based access control.
-
-### SYSKAT Technologies
-**Mobile & Web Developer Intern | 2025**
-
-Developed a Flutter patient application and supporting backend and clinician dashboard.
-
----
 
 ## ` EDUCATION`
 
@@ -213,20 +140,9 @@ Areas of study include systems, cybersecurity, cryptography, network and infrast
 ### Licence — Informatique de Gestion / ITM
 **ISCAE Mauritania | 2023 — 2026**
 
-Graduated, ranked second in the graduating class.
 
 ---
 
-## `08 // ACHIEVEMENTS & COMMUNITY`
-
-- 🥇 First Place — AI/ML Track, NKTT AI Build 2026.
-- 🥈 Ranked 2nd in Licence graduating class.
-- 👥 Founder — ISCAE Developers Community.
-- 🇲🇷 Member — Mauritanian Engineering Community.
-- 🚀 Founder — SIHASOFT.
-- 🤖 Co-founder — SAWAQLI AI.
-
----
 
 <p align="center">
 <i>Secure the systems. Understand the networks. Build resilient infrastructure.</i>
